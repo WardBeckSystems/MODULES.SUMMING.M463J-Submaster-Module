@@ -19,7 +19,7 @@
    "M463AC/PINOUTS/1986 - M463AC - 463-04-009 - CONNECTOR REAR VIEW.pinout.json",
    "M463J/PINOUTS/1972 - M463J - 463-04-009 - CONNECTOR REAR VIEW HALE.pinout.json"
   ],
-  "sheet": "Engineering/RTO-144/M463J/M463J.rto144.json",
+  "sheet": "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463J-Submaster-Module/PINOUTS/M463J.rto144.json",
   "sheet_agrees": null
  },
  "pins": [
