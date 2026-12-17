@@ -13,6 +13,8 @@ Ward-Beck Systems M463J, 1972|5. Wiki page: [M463J on WBSps.ca](https://wardbeck
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1972 - M463J - P002 - 1-1.jpg](MANUALS/1972%20-%20M463J%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
